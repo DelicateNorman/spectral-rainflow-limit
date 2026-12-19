@@ -1,0 +1,6 @@
+lag integral 0.3723951644722447006825479
+comb via cumulants 11.4675956618955202496395
+trial coefficient 96*R**2*U**2 + 288*R**2*V**2 expectation 768
+mixed coefficient 640
+65536 integer records: streaming versus shortest pair
+1200 full prefix comparisons and 3600 longer stack checks
